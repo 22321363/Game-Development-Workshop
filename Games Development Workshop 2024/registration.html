@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration | Game Development Workshop</title>
+
+  <link rel="stylesheet" href="style.css" />
+<link rel="shortcut icon" type="image/x-icon" href="icon.ico" />
+
+</head>
+<body>
+
+  <header class="banner">
+
+     <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="workshop.html">Workshop Details</a></li>
+        <li><a href="#">Registration</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="overlay">
+      <h1 >Register for the Workshop</h1>
+      <p >Secure your seat today and be part of the dream!</p>
+    </div>
+   
+  </header>
+
+  
+  <main>
+    <section class="registration-form" >
+      <h2>Registration Details</h2>
+      <div class="pricing-info" >
+      
+      
+        <p><strong> How the total is calculated:</strong></p>
+        <ul>
+          <li>Each selected session adds its price to the daily participant type fee.</li>
+          <li>Total cost = (<em>Participant Fee + Session Fee</em>) × Number of Days × Number of Sessions</li>
+          <li>If you select *more than 2 sessions* and your total exceeds *€1000*, you get a <strong>15% discount</strong>.</li>
+        </ul>
+      </div>
+      
+      <form id="regForm">
+        
+        <fieldset >
+            <legend>Participant Type <small>(Price per day)</small></legend>
+            <label><input type="radio" name="type" value="Presenter"> Presenter (€100/day)</label><br>
+            <label><input type="radio" name="type" value="Audience"> Audience (€150/day)</label>
+          </fieldset>
+          
+          <fieldset >
+            <legend>Select Sessions <small>(Price per day)</small></legend>
+            <label><input type="checkbox" name="session" value="1"> Intro to Software Engines (€30/day)</label><br>
+            <label><input type="checkbox" name="session" value="2"> Advanced Programming and Characters Rigging (€40/day)</label><br>
+            <label><input type="checkbox" name="session" value="3"> Environment Building and World Structure (€35/day)</label><br>
+            <label><input type="checkbox" name="session" value="4"> Professional Game Development and Games in Industry (€50/day)</label>
+          </fieldset>
+          
+
+        
+
+        <fieldset >
+          <legend>Select Attendance Dates</legend>
+          <label>From: <input type="date" id="startDate" min="2024-08-05" max="2024-08-09" required>
+            </label>
+           <label>To: <input type="date" id="endDate" min="2024-08-05" max="2024-08-09" required>
+            </label>
+        </fieldset>
+
+        <button type="button" id="calculateBtn" class="calcu-btn" >Calculate Total</button>
+
+        <div id="result"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Game Development Workshop (GDW) . All rights reserved to Hasan , Eyad and Jubran.</p>
+  </footer>
+
+ 
+  <script src="script.js"></script>
+</body>
+</html>
+
+

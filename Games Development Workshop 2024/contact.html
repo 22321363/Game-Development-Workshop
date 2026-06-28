@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Game Development Workshop</title>
+
+  <link rel="shortcut icon" type="image/x-icon" href="icon.ico" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+
+
+
+  <header class="banner">
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="workshop.html">Workshop Details</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="overlay">
+      <h1 >Contact Us</h1>
+      <p >We're here to help — send us your questions.</p>
+    </div>
+    
+  </header>
+
+  <main>
+    <section class="contact-form" >
+      <h2>Send Us a Message</h2>
+      <form id="contactForm">
+        <label for="name">Name *</label>
+        <input type="text" id="name" required />
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" required />
+
+        <label for="subject">Subject *</label>
+        <input type="text" id="subject" required />
+
+        <label for="message">Message *</label>
+        <textarea id="message" rows="5" required></textarea>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+        <div id="contactResult"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+<p>&copy; 2024 Game Development Workshop (GDW) . All rights reserved to Hasan ,
+       Eyad and Jubran.</p>
+  </footer>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
